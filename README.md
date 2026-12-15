@@ -1,5 +1,10 @@
 # bestbets-svc
 ## Build
+
+Install the .NET 10 SDK (10.0.100 or a later 10.0 SDK). The SDK is selected by `global.json`.
+
+For IIS deployment, install the .NET 10 Hosting Bundle on the server before deploying the API.
+
 ```
 cd bestbets-api
 
